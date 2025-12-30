@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeonType | Pro Speed Test</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="landing-page" id="landingPage">
+        <h1 class="glitch" data-text="NeonType">NeonType</h1>
+        <p class="subtitle">Test your coding speed.</p>
+        <button class="start-btn" onclick="startGame()">START GAME</button>
+    </div>
+
+    <div class="container blur-effect" id="gameArea">
+        <div class="stats-container">
+            <div class="stat-box">
+                <span class="label">Time</span>
+                <span class="value" id="timer">0</span>
+                <span class="unit">s</span>
+            </div>
+            <div class="stat-box">
+                <span class="label">WPM</span>
+                <span class="value" id="wpm">0</span>
+            </div>
+            <div class="stat-box">
+                <span class="label">Accuracy</span>
+                <span class="value" id="accuracy">100</span>
+                <span class="unit">%</span>
+            </div>
+        </div>
+
+        <div class="input-wrapper">
+            <div class="quote-display" id="quoteDisplay"></div>
+            <textarea id="quoteInput" class="quote-input" spellcheck="false"></textarea>
+        </div>
+        
+        <div class="controls">
+            <button class="restart-btn" onclick="resetGame()">Restart</button>
+            <p class="instruction" id="instructionText">Timer starts when you type...</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
